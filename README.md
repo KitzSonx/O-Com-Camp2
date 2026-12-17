@@ -9,6 +9,10 @@ Personal notes from Thailand’s POSN Computer Olympiad Camp 2. The guide covers
 
 ---
 
+## Practice example
+
+After reading the graph section, model a grid as an unweighted graph and use BFS to count the fewest moves from a start cell to a goal. Test a grid where the goal cannot be reached.
+
 ## 📚 Topics Overview
 
 เนื้อหาในค่าย 2 จะแบ่งเป็นกลุ่มหลักๆ ดังนี้:
