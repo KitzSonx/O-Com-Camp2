@@ -1,10 +1,11 @@
 # 🧠 สรุปเนื้อหาและโค้ด สอวน. คอมพิวเตอร์ ค่าย 2 (Ocom Camp 2)
 
+Personal notes from Thailand’s POSN Computer Olympiad Camp 2. The guide covers complexity analysis, C++ STL, data structures, graph algorithms, dynamic programming, and greedy techniques. The main notes below are in Thai.
+
 คลังสรุปเนื้อหา, โค้ดตัวอย่าง, และเทคนิคการแก้ปัญหา จากการเข้าค่าย สอวน. คอมพิวเตอร์ ค่าย 2
 
 เป้าหมายของค่ายนี้ คือ จะบอกว่าเราไม่ได้แข่งกันแค่ว่า "ใครเขียนโค้ดได้" แต่แข่งกันว่า **"ใครเขียนโค้ดได้มีประสิทธิภาพที่สุด"** เนื้อหาจึงเน้นไปที่การวิเคราะห์ **Time Complexity**, การเลือกใช้ **Data Structures** ให้เหมาะกับปัญหา และการออกแบบ **Algorithm** ที่ซับซ้อน เพื่อจัดการข้อมูลขนาดใหญ่ให้ได้ภายในเวลาที่กำหนด
 
-* **แหล่งข้อมูลสไลด์:** สไลด์ประกอบการบรรยายทั้งหมดจะอยู่ที่โฟลเดอร์ `/02 Camp 2 Slides` (หรือ `/slide/Camp 2`)
 
 ---
 
